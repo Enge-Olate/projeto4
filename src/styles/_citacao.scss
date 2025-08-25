@@ -1,0 +1,14 @@
+@use "mixins";
+
+.citacao {
+    
+    &__text {
+    text-align: center;
+    h1 {
+      @include mixins.titulos(6rem);
+    }
+    i {
+      @include mixins.subTitulos(2rem);
+    }
+  }
+}

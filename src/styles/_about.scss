@@ -1,0 +1,20 @@
+@use "variaveis";
+@use "mixins";
+
+.about {
+  height: auto;
+  h1 {
+    @include mixins.titulos(2.5rem);
+    color: variaveis.$vermelhoSangue;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  &__container {
+    display: flex;
+    justify-content: space-evenly;
+    p {
+      @include mixins.text(1.5rem);
+    }
+   
+  }
+}

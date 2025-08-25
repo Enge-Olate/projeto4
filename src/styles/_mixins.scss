@@ -1,0 +1,23 @@
+@use 'variaveis';
+
+@mixin titulos($fontSize: 3rem) {
+  font-size: $fontSize;
+  color: variaveis.$corTitulo;
+  font-family: "Roboto-condensed";
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+@mixin subTitulos($fontSize:1rem){
+    color: variaveis.$corSubtitulo;
+    margin-bottom: 1rem;
+    font-family: 'Oswald';
+    font-weight: 200;
+    font-size: $fontSize;
+}
+@mixin text($fontSize:1rem){
+    font-family: 'Oswald';
+    font-size: $fontSize;
+    color: variaveis.$corSubtitulo;
+}

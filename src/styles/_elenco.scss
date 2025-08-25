@@ -1,0 +1,24 @@
+@use "mixins";
+@use "variaveis";
+
+.cast {
+  height: auto;
+  display: flex;
+  flex-direction: column-reverse;
+  text-align: center;
+  align-items: center;
+  &__persons {
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+
+    h1 {
+      @include mixins.titulos(2.5rem);
+      color: variaveis.$vermelhoSangue;
+    }
+    &__list {
+      &__item {
+        @include mixins.text(1.5rem);
+      }
+    }
+  }
+}

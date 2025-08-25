@@ -1,0 +1,44 @@
+@use "variaveis";
+@use "mixins";
+.diretor {
+  text-align: center;
+  h1 {
+    @include mixins.titulos(2.5rem);
+    color: variaveis.$vermelhoSangue;
+    text-transform: uppercase;
+  }
+  h2 {
+    @include mixins.subTitulos(2rem);
+  }
+  &__awards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: variaveis.$corFundoHeader;
+    text-align: justify;
+    gap: 4rem;
+    p {
+      @include mixins.text(1.5rem);
+      
+    }
+    span{
+        text-transform: uppercase;
+        color: variaveis.$vermelhoSangue;
+    }
+
+    &__records {
+      h3 {
+        @include mixins.subTitulos(2rem);
+        color: #000;
+        text-align: center;
+      }
+      background-color: variaveis.$corFundoDiretor;
+      &__list {
+        @include mixins.text(1.5rem);
+        li {
+          text-align: justify;
+          margin: 0 auto;
+        }
+      }
+    }
+  }
+}

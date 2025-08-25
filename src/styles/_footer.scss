@@ -1,0 +1,59 @@
+@use "variaveis";
+@use "mixins";
+
+.footer {
+  padding: 4rem 2rem;
+  text-transform: uppercase;
+  text-align: center;
+
+  &__container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+
+    &__produtoras {
+      display: flex;
+      flex-direction: column;
+
+      h1 {
+        @include mixins.titulos(2rem);
+        color: variaveis.$vermelhoSangue;
+      }
+      img {
+        width: 100px;
+        border-radius: 25%;
+        margin-bottom: 0.6rem;
+      }
+    }
+    &__description {
+      ul {
+        @include mixins.text(1.5rem);
+        li {
+          list-style-type: circle;
+          list-style: variaveis.$vermelhoSangue;
+        }
+        ::marker {
+          // font-size: 2rem;
+          @include mixins.text(2rem);
+          color: variaveis.$vermelhoSangue;
+        }
+      }
+    }
+  }
+  &__contato {
+    margin-top: 2rem;    
+      :last-child{
+        margin-right: 50px;
+      }
+    li {
+      display: inline;
+      a {
+        color: variaveis.$vermelhoSangue;
+      }
+      img {
+        width: 2rem;
+      }
+    }
+  }
+}

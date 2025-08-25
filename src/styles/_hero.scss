@@ -1,0 +1,21 @@
+@use "variaveis";
+@use 'mixins';
+.hero {
+  // padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  &__content {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    h1 {
+      @include mixins.titulos(6rem);
+    }
+    i{
+      @include mixins.subTitulos(2rem);
+    }
+  
+  }
+  }

@@ -1,0 +1,13 @@
+@use 'variaveis';
+@use 'mixins';
+
+.trailer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    h1{
+        @include mixins.titulos(2.5rem);
+        color: variaveis.$vermelhoSangue;
+    }
+    
+}
