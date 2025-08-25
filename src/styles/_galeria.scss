@@ -6,6 +6,10 @@
     text-align: center;
     @include mixins.titulos(2.5rem);
     color: variaveis.$vermelhoSangue;
+    @media (max-width: 768px) {
+      @include mixins.titulos(2rem);
+      color: variaveis.$vermelhoSangue;
+    }
   }
   &__container {
     background-color: variaveis.$corFundoHeader;
@@ -14,7 +18,7 @@
     padding: 1.5rem;
     justify-items: center;
     gap: 1.5rem;
-    border-radius: 0.5rem ;
+    border-radius: 0.5rem;
     &__item {
       margin: 0;
       overflow: hidden;

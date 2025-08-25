@@ -2,10 +2,17 @@
 @use "mixins";
 .diretor {
   text-align: center;
+  @media (max-width: 768px) {
+    height: auto;
+  }
   h1 {
     @include mixins.titulos(2.5rem);
     color: variaveis.$vermelhoSangue;
     text-transform: uppercase;
+    @media (max-width: 768px) {
+      @include mixins.titulos(2rem);
+      color: variaveis.$vermelhoSangue;
+    }
   }
   h2 {
     @include mixins.subTitulos(2rem);
@@ -16,27 +23,45 @@
     background-color: variaveis.$corFundoHeader;
     text-align: justify;
     gap: 4rem;
+    @media (max-width: 768px) {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
     p {
       @include mixins.text(1.5rem);
-      
+      @media (max-width: 768px) {
+        @include mixins.text(1rem);
+        text-align: center;
+      }
     }
-    span{
-        text-transform: uppercase;
-        color: variaveis.$vermelhoSangue;
+    span {
+      text-transform: uppercase;
+      color: variaveis.$vermelhoSangue;
     }
 
     &__records {
+      background-color: variaveis.$corFundoDiretor;
       h3 {
         @include mixins.subTitulos(2rem);
         color: #000;
         text-align: center;
+        @media (max-width: 768px) {
+          @include mixins.subTitulos(1.5rem);
+          color: variaveis.$corFundoHeader;
+        }
       }
-      background-color: variaveis.$corFundoDiretor;
       &__list {
         @include mixins.text(1.5rem);
+        @media (max-width: 768px) {
+          @include mixins.text(1rem);
+        }
         li {
           text-align: justify;
           margin: 0 auto;
+          @media (max-width: 768px) {
+            text-align: center;
+          }
         }
       }
     }

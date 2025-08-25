@@ -1,14 +1,26 @@
 @use "mixins";
 
 .citacao {
-    
+    @media (max-width:768px) {
+      display: flex;
+      align-items: center;
+    }
     &__text {
     text-align: center;
+    
     h1 {
       @include mixins.titulos(6rem);
+      @media (max-width:768px) {
+      @include mixins.titulos(2.5rem);
+        
+      }
     }
     i {
       @include mixins.subTitulos(2rem);
+      @media (max-width:768px) {
+      @include mixins.subTitulos(1.5rem);
+        
+      }
     }
   }
 }

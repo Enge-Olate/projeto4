@@ -4,13 +4,17 @@
 .footer {
   padding: 4rem 2rem;
   text-transform: uppercase;
-  text-align: center;
-
+  // text-align: center;
+  @media (max-width: 768px) {
+    padding: 0.5rem 1rem;
+    margin-bottom: 2rem;
+  }
   &__container {
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-around;
+    flex-wrap: wrap;
 
     &__produtoras {
       display: flex;
@@ -19,40 +23,65 @@
       h1 {
         @include mixins.titulos(2rem);
         color: variaveis.$vermelhoSangue;
+        @media (max-width: 768px) {
+          @include mixins.titulos(.9rem);
+          color: variaveis.$vermelhoSangue;
+        }
       }
       img {
         width: 100px;
         border-radius: 25%;
         margin-bottom: 0.6rem;
+        @media (max-width: 768px) {
+          width: 50px;
+          border-radius: 5%;
+        }
       }
     }
     &__description {
       ul {
         @include mixins.text(1.5rem);
+        @media (max-width: 768px) {
+          @include mixins.text(1rem);
+        }
         li {
           list-style-type: circle;
           list-style: variaveis.$vermelhoSangue;
         }
         ::marker {
-          // font-size: 2rem;
           @include mixins.text(2rem);
           color: variaveis.$vermelhoSangue;
+          @media (max-width: 768px) {
+          @include mixins.text(1rem);
+          color: variaveis.$vermelhoSangue;
+
+        }
         }
       }
     }
   }
   &__contato {
-    margin-top: 2rem;    
-      :last-child{
-        margin-right: 50px;
+    margin-top: 2rem;
+    :last-child {
+      margin-right: 50px;
+      @media (max-width:768px) {
+        display: inline;
+        margin:0;
+        margin-right: 5px;
+        
       }
+    }
     li {
       display: inline;
       a {
         color: variaveis.$vermelhoSangue;
+        
       }
       img {
         width: 2rem;
+        @media (max-width:768px) {
+          width: 1.5rem;
+        }
       }
     }
   }

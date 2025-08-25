@@ -1,11 +1,15 @@
 @use "variaveis";
-@use 'mixins';
+@use "mixins";
 .hero {
-  // padding: 4rem 2rem;
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
+  @media (max-width: 768px) {
+    // display: block;
+    margin: auto;
+    height: 100vh;
+  }
   &__content {
     display: flex;
     align-items: center;
@@ -13,9 +17,23 @@
     h1 {
       @include mixins.titulos(6rem);
     }
-    i{
+    i {
       @include mixins.subTitulos(2rem);
     }
-  
+    @media (max-width:768px){
+      h1{
+      @include mixins.titulos(1rem);
+
+      }
+      i{
+      @include mixins.subTitulos(.9rem);
+
+      }
+    }
+    @media (min-width:854px) {
+      h1{
+        @include mixins.titulos(3rem);
+      }
+    }
   }
-  }
+}
