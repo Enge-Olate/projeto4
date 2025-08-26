@@ -21,7 +21,6 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     background-color: variaveis.$corFundoHeader;
-    text-align: justify;
     gap: 4rem;
     @media (max-width: 768px) {
       display: grid;
@@ -32,7 +31,11 @@
       @include mixins.text(1.5rem);
       @media (max-width: 768px) {
         @include mixins.text(1rem);
-        text-align: center;
+      }
+      @media (min-width:854px) {
+        @include mixins.text(1rem);
+        text-align: justify;
+        line-height:25px;
       }
     }
     span {
