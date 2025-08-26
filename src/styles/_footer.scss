@@ -11,9 +11,8 @@
   }
   &__container {
     display: flex;
-    flex-direction: row;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-between;
     flex-wrap: wrap;
 
     &__produtoras {
@@ -62,25 +61,25 @@
   }
   &__contato {
     margin-top: 2rem;
-    :last-child {
-      margin-right: 50px;
-      @media (max-width:768px) {
+    ul{
+      text-align: center;
+      li {
         display: inline;
-        margin:0;
-        margin-right: 5px;
-        
-      }
-    }
-    li {
-      display: inline;
-      a {
-        color: variaveis.$vermelhoSangue;
-        
-      }
-      img {
-        width: 2rem;
         @media (max-width:768px) {
-          width: 1.5rem;
+          display: block;
+          margin-bottom: 10px;
+        }
+        :first-child{margin-left: 50px;}
+        a {
+          color: variaveis.$vermelhoSangue;
+          
+        }
+        img {
+          width: 2rem;
+          border-radius: 25%;
+          @media (max-width:768px) {
+            width: 1.5rem;
+          }
         }
       }
     }
