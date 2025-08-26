@@ -12,6 +12,9 @@
     }
   }
   &__container {
+    @media (min-width:854px) {
+      grid-template-columns: 1fr 1fr;
+    }
     background-color: variaveis.$corFundoHeader;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
