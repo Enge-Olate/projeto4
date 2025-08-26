@@ -31,4 +31,4 @@ gulp.task("watch", function () {
   gulp.watch("src/scripts/*.js", gulp.series("scripts"));
 });
 
-gulp.task("default", gulp.parallel("sass", "scripts", "watch", "imagemin"));
+gulp.task("default", gulp.parallel("sass", "scripts","imagemin"));
